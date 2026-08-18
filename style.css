@@ -1,0 +1,336 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+           
+        }
+/* =========================
+   NAVBAR SECTION
+========================= */
+        .container{
+            background-image: linear-gradient(rgba(0, 0, 0, 0.349), rgba(0, 0, 0, 0.363)),
+                  url('./images/bg1.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 30px 0;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.288);
+            padding: 10px 30px;
+            border-radius: 40px;
+            width: 80%;
+            max-width: 1200px;
+            box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2),
+                -4px -4px 10px rgba(255, 255, 255, 0.178);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 14px;
+        }
+
+        .nav-links li a {
+            padding: 10px 15px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 16px;
+            color: #222222;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links li a:hover {
+            background-color: #c3c6c788;
+        }
+
+        .contact-buttons {
+            display: flex;
+            gap: 10px;
+        }
+
+        .icon-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(80, 125, 151, 0.2);
+            border: none;
+            border-radius: 50%;
+            box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2),
+                -4px -4px 10px rgba(255, 255, 255, 0.4);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .icon-btn i {
+            font-size: 18px;
+            color: #fff;
+        }
+
+        .icon-btn:hover {
+            background: rgba(255, 255, 255, 0.3);
+            box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3),
+                -2px -2px 6px rgba(255, 255, 255, 0.5);
+            color: #4a90e2;
+        }
+
+        .icon-btn:active {
+            box-shadow: inset 2px 2px 5px rgba(255, 255, 255, 0.6),
+                inset -2px -2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        .menu-icon{
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        @media (max-width:800px){
+            .navbar{
+                width: 90%;
+            }
+            .nav-links{
+                gap:4px;
+                
+            }
+            .nav-links li a{
+                font-size: 16px;
+            }
+            .contact-buttons{
+                display: none;
+            }
+        }
+        @media (max-width:570px){
+                .menu-icon{
+                    display: block;
+                }
+                .nav-links{
+                    display: none;
+                    flex-direction: column;
+                    background-color: rgba(255, 255, 255, 0.95);
+                    border-radius: 8px;
+                    position: absolute;
+                    top: 70px;
+                    left: 22px;
+                    width: 90%;
+                    height: 200px;
+                    align-items: center;
+                    justify-content: center;
+                    padding: 20px 0;
+                    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+                    
+                }
+                .nav-links.active{
+                    display: flex;
+                    gap: 20px;
+                    transition: all 0.6s ease;
+                }
+        }
+
+
+  
+/* =========================
+   HERO SECTION
+========================= */  
+
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #080808;
+    color: #fff;
+    padding: 70px 8% 30px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.5fr;
+    gap: 60px;
+
+    border-top: 1px solid #222;
+}
+
+/* Footer Headings */
+
+footer h1 {
+    font-size: 20px;
+    margin-bottom: 25px;
+    color: #fff;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+footer h1::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 40px;
+    height: 2px;
+    background: #6fa7ad;
+}
+
+/* Lists */
+
+footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+footer ul li {
+    color: #aaa;
+    margin-bottom: 14px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+footer ul li:hover {
+    color: #6fa7ad;
+    transform: translateX(5px);
+}
+
+/* Newsletter */
+
+footer p {
+    color: #999;
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 500px;
+    margin-bottom: 25px;
+}
+
+/* Email Group */
+
+.email-group {
+    display: flex;
+    width: 100%;
+    max-width: 450px;
+    background: #151515;
+    border: 1px solid #292929;
+    border-radius: 30px;
+    padding: 5px;
+}
+
+.email-group input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #fff;
+    padding: 12px 15px;
+    font-size: 14px;
+}
+
+.email-group input::placeholder {
+    color: #777;
+}
+
+.email-group button {
+    border: none;
+    background: #6fa7ad;
+    color: #fff;
+    padding: 0 22px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.email-group button:hover {
+    background: #fff;
+    color: #111;
+}
+
+/* Social Icons */
+
+.social-icons {
+    justify-content: flex-end;
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.social-icons i {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #333;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #aaa;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.social-icons i:hover {
+    background: #6fa7ad;
+    border-color: #6fa7ad;
+    color: #fff;
+}
+.footer-bottom {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding-top: 25px;
+    margin-top: 20px;
+    border-top: 1px solid #222;
+}
+
+.footer-bottom p {
+    margin: 0;
+    color: #777;
+    font-size: 14px;
+}
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 800px) {
+    footer {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        padding: 50px 6% 30px;
+    }
+
+    footer > div:last-child {
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 570px) {
+    footer {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 45px 7% 25px;
+    }
+
+    footer > div:last-child {
+        grid-column: span 1;
+    }
+
+    footer h1 {
+        font-size: 18px;
+    }
+
+    .email-group {
+        max-width: 100%;
+    }
+    .social-icons{
+        justify-content: center;
+    }
+}
